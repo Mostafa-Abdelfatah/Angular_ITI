@@ -1,0 +1,11 @@
+<div class="store-section">
+  <h2>Available Products</h2>
+  <div class="product-grid">
+    @for (product of products; track product.id) {
+      <app-product-item
+        [product]="product"
+        (add)="handleChildAdd($event)">
+      </app-product-item>
+    }
+  </div>
+</div>
