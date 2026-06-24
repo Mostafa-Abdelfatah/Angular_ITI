@@ -1,0 +1,31 @@
+# =========================
+# Node / Angular (Frontend)
+# =========================
+node_modules/
+dist/
+.angular/
+npm-debug.log
+yarn-error.log
+
+# =========================
+# Java / Maven (Backend)
+# =========================
+target/
+*.class
+*.jar
+*.war
+*.ear
+*.log
+
+# =========================
+# IDEs (WebStorm & IntelliJ)
+# =========================
+.idea/
+*.iml
+.vscode/
+
+# =========================
+# Operating System Files
+# =========================
+.DS_Store
+Thumbs.db

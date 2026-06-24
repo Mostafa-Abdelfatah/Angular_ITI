@@ -1,0 +1,7 @@
+.cart-container { border: 0.1rem solid #0056b3; padding: 1.5rem; border-radius: 0.5rem; margin-top: 2rem; }
+.cart-item { margin-bottom: 1.5rem; padding-bottom: 1.5rem; border-bottom: 0.1rem solid #eee; }
+.cart-item__controls { margin-top: 0.8rem; }
+.cart-item__input { width: 4rem; padding: 0.4rem; margin-left: 0.5rem; }
+.cart-item__total { margin-top: 0.8rem; color: #555; }
+.cart-summary { margin-top: 2rem; padding-top: 1rem; border-top: 0.2rem solid #333; }
+.cart-summary__discount { color: green; font-size: 1.1rem; }

@@ -1,0 +1,7 @@
+<div style="max-width: 900px; margin: 0 auto; padding: 2rem; font-family: sans-serif;">
+  <h1>Enterprise E-Commerce App</h1>
+
+  <app-product-list (productAdded)="handleProductAdded($event)"></app-product-list>
+
+  <app-cart [cart]="activeCart"></app-cart>
+</div>
