@@ -1,0 +1,12 @@
+<nav style="padding: 1rem; background: #333; color: white; display: flex; gap: 1rem;">
+    <a routerLink="/products" style="color: white; text-decoration: none;">All Products</a>
+    <a routerLink="/products/new" style="color: white; text-decoration: none;">Add Product</a>
+</nav>
+
+<div *ngIf="isLoading" style="text-align: center; padding: 2rem;">
+    <h2>⏳ Loading Data... Please wait.</h2>
+</div>
+
+<div *ngIf="!isLoading" style="padding: 2rem;">
+    <router-outlet></router-outlet>
+</div>

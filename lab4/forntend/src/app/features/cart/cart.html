@@ -1,0 +1,29 @@
+<div class="cart-container">
+  <h2>Shopping Cart</h2>
+
+  @if (cart.cartItems.length === 0) {
+    <p>Your cart is empty.</p>
+  }
+
+  @for (item of cart.cartItems; track item.product.id) {
+    <div class="cart-item">
+      <strong>{{ item.product.name }}</strong>
+
+      <div class="cart-item__controls">
+        <label>Amount: </label>
+        <input type="number" [(ngModel)]="item.quantity" min="1" class="cart-item__input">
+      </div>
+
+      <div class="cart-item__total">
+        Item Total: <strong>{{ item.itemTotal | currency:'USD' }}</strong>
+      </div>
+    </div>
+  }
+
+  @if (cart.cartItems.length > 0) {
+    <div class="cart-summary">
+      <p>Total Before Discount: <strong>{{ cart.totalMoney | currency:'USD' }}</strong></p>
+      <p class="cart-summary__discount">Total After Discount (10%): <strong>{{ cart.totalAfterDiscount | currency:'USD' }}</strong></p>
+    </div>
+  }
+</div>
